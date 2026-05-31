@@ -171,12 +171,12 @@
                     }
 
                     if (navigator.clipboard && navigator.clipboard.writeText) {
-                        navigator.clipboard.writeText(text).then(showSuccess).catch(fallbackCopy);
+                        navigator.clipboard.writeText(text).then(showSuccess).catch(fallwhiteCopy);
                     } else {
-                        fallbackCopy();
+                        fallwhiteCopy();
                     }
 
-                    function fallbackCopy() {
+                    function fallwhiteCopy() {
                         var ta = document.createElement('textarea');
                         ta.value = text;
                         ta.setAttribute('readonly', '');

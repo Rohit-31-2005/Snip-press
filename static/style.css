@@ -2,7 +2,10 @@
    SNIP·PRESS — Neo-brutalist letterpress theme
    No glass, no blur cards, no purple SaaS gradients
    ========================================================================== */
-
+body{
+    background: linear-gradient(135deg,#070B34,#1D2671,#C33764);
+    color:rgb(255, 255, 255);
+}
 :root {
   --paper: #ede8dc;
   --paper-dark: #e2dbd0;
@@ -61,7 +64,7 @@ body {
   inset: 0;
   background-color: var(--paper);
   background-image: radial-gradient(circle, rgba(26, 26, 26, 0.14) 1px, transparent 1px);
-  background-size: 14px 14px;
+  background-size: 16px 16px;
   opacity: 0.55;
 }
 
